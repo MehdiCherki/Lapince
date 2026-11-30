@@ -20,7 +20,7 @@ services:
 
   # --- Redis (compteurs du limiteur de tentatives de l'API) ---
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     restart: unless-stopped
     environment:
       REDIS_PASSWORD: ${REDIS_PASSWORD:?REDIS_PASSWORD manquant dans .env}
